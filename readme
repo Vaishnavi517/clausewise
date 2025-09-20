@@ -1,0 +1,187 @@
+ClauseWise: AI-Powered Legal Document Analyzer & Virtual Lawyer
+# Introduction
+
+Legal contracts are long and full of technical terms. ClauseWise is an AI application that makes contracts understandable and actionable for everyone — businesses, citizens, students, and lawyers. It reads documents (PDF/DOCX/TXT), breaks clauses down into plain language, answers questions like a virtual lawyer, checks compliance, provides multilingual awareness, trains students (EduLaw), and connects clients with lawyers by case and budget.
+
+# Objectives
+
+Make legal documents easy to understand.
+
+Reduce time and cost for legal review.
+
+Raise legal awareness for everyone.
+
+Provide practical training for law students.
+
+Recommend lawyers when human help is needed.
+
+# Key Features (Simple & Descriptive)
+## Core Features (Basic)
+
+Clause Simplification — Rewrites complex clauses in plain language.
+
+Clause Extraction & Breakdown — Splits the document into clear sections/clauses.
+
+Named Entity Recognition (NER) — Finds people, dates, amounts, obligations.
+
+Document Classification — Detects NDA, lease, employment contract, etc.
+
+Multi-Format Support — Accepts PDF, DOCX, TXT.
+
+User Interface — Simple web UI (Streamlit/Gradio or React).
+
+Advanced (Virtual Lawyer Mode)
+
+Q&A Assistant — Ask questions about the contract; get clause-referenced answers.
+
+“What If?” Simulator — Simulate outcomes (e.g., “What if Party B fails to deliver?”).
+
+Obligation Tracker — Turn obligations into a checklist with reminders.
+
+Risk Scoring — Flags risky or unfair clauses.
+
+### Awareness & Compliance
+
+Legal Awareness Layer — Explains relevant laws and rights in simple terms.
+
+Compliance Checker — Flags GDPR/HIPAA/labor law issues.
+
+Multilingual Reports — Generate results in the user’s preferred language.
+
+Know Your Rights — Quick guides for common situations (tenant, consumer, employee).
+
+### Lawyer Matchmaking
+
+Suggests lawyers by case type and budget.
+
+Shows profiles (expertise, fees, ratings).
+
+Option to request/book consultations.
+
+### EduLaw — Learning Tool
+
+Practice Mode — Students upload documents and learn by example.
+
+Quiz Mode — Tests like “spot the unfair clause.”
+
+Negotiation Practice — AI suggests improved clause language.
+
+Gamification — Points, badges, leaderboards for learning motivation.
+
+### Future Ideas
+
+Version tracking (how clauses change across drafts).
+
+Link clauses to precedent/legal cases.
+
+Contract stress-tests (bankruptcy, law changes).
+
+Visual icons/metaphors for clause types for quick scanning.
+
+# System Architecture — Visual Diagram & Explanation
+Visual (ASCII) Diagram — high level
+[ User (Browser / Mobile) ]
+            │
+            ▼
+   [ Web Frontend (UI/Chat) ]
+            │
+            ▼
+       [ API Gateway ]
+            │
+    ┌───────┴────────┐
+    │ Backend Server │
+    │  - Upload API  │
+    │  - Auth & User │
+    │  - Jobs Queue  │
+    └───────┬────────┘
+            │
+  ┌─────────┴──────────────────────────┐
+  │       Processing & AI Services     │
+  │ 1) Preprocessing (OCR / Extract)   │
+  │ 2) Analysis (Clause extraction)    │
+  │ 3) NER & Classification            │
+  │ 4) LLM / Simplification (Granite)  │
+  │ 5) Reasoning Engine (What-If, Risk)│
+  │ 6) Compliance Checker              │
+  └─────────┬──────────────────────────┘
+            │
+    ┌───────┴─────────┐
+    │ Output & Storage│
+    │ - Reports (multi-lang)│
+    │ - EduLaw module       │
+    │ - Lawyer Marketplace  │
+    │ - DB / Document Store │
+    └───────┬──────────────┘
+            │
+   ┌────────┴──────────┐
+   │ Integrations & API│
+   │ - Payments (Stripe)│
+   │ - Calendar (Google) │
+   │ - E-sign, Booking   │
+   └────────────────────┘
+
+Plain-english flow
+
+User uploads a document through the web UI.
+
+Preprocessing performs OCR (if needed) and extracts text.
+
+Analysis segments text into clauses, runs NER, and classifies document type.
+
+LLM generates simplified clause text and answers user queries.
+
+Reasoner simulates scenarios (What-If) and computes risk/obligations.
+
+Compliance checker compares clauses against rules (jurisdiction-aware).
+
+Outputs: an interactive report, obligation checklist, multilingual export, EduLaw tasks, and lawyer suggestions.
+
+# User Journey Examples (Concise)
+
+Citizen uploads a rental agreement → receives plain-language summary, rights alerts, and risk flags.
+
+Business uploads supplier contract → gets compliance check, obligations checklist, and renewal reminders.
+
+Student uploads NDA → gets a quiz and negotiation suggestions (EduLaw).
+
+Client needs help → ClauseWise suggests lawyers within budget and lets them book a consult.
+
+# Outcomes & Benefits (Short)
+
+Saves time and cost on legal review.
+
+Makes legal knowledge accessible and affordable.
+
+Trains students with real documents.
+
+Provides a practical bridge from AI to human lawyers.
+
+# Roadmap (Phases — simple)
+
+Phase 1 (MVP): Upload, preprocessing, clause extraction, simplification, NER, basic UI.
+
+Phase 2: Virtual lawyer Q&A, What-If simulator, risk scoring, obligation tracker.
+
+Phase 3: Compliance checks, multilingual exports, lawyer matchmaking.
+
+Phase 4: EduLaw gamification, precedent linking, contract stress-tests, marketplace scale.
+
+# Quick Next Steps (to turn this into an app)
+
+Confirm MVP scope and tech choices (frontend + backend + LLM).
+
+Build a small prototype: upload → extract → simplify one document type (NDA).
+
+Validate outputs with 2–3 partner lawyers.
+
+Add chat interface and one “What-If” scenario.
+
+Launch alpha to small set of users; collect feedback.
+
+If you want, I can now:
+
+convert this into a one-page PDF (clean layout) for stakeholders,
+
+or generate wireframes for the main screens (Upload, Analysis, Chat, Lawyer Marketplace, EduLaw),
+
+or produce a developer-ready API skeleton (OpenAPI) for the backend.
